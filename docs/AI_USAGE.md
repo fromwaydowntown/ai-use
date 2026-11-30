@@ -1,14 +1,14 @@
 # AI Usage
 
 <!-- ai-use:dashboard -->
-_Last updated: 2026-11-29 14:45 UTC_
+_Last updated: 2026-11-30 17:47 UTC_
 
 ## At a glance
 
 | | |
 |---|---|
 | **AI share this week** | **0%** &nbsp; <sub>→ 0 pts vs last week</sub> |
-| **AI lines this week** | 0 of 13 added |
+| **AI lines this week** | 0 of 0 added |
 | **AI lines last 12 weeks** | 0 |
 | **Active tools this week** | — |
 
@@ -17,7 +17,7 @@ _Last updated: 2026-11-29 14:45 UTC_
 ```mermaid
 xychart-beta
     title "% of new lines attributed to AI"
-    x-axis ["W37", "W38", "W39", "W40", "W41", "W42", "W43", "W44", "W45", "W46", "W47", "W48"]
+    x-axis ["W38", "W39", "W40", "W41", "W42", "W43", "W44", "W45", "W46", "W47", "W48", "W49"]
     y-axis "%" 0 --> 100
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 ```
